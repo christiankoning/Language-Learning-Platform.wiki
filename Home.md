@@ -1,1 +1,1 @@
-Welcome to the Language-Learning-Platform wiki!
+# Welcome to the Language Learning Platform wiki!
